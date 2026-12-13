@@ -242,7 +242,7 @@ export function SettingsView({
         <div className="flex items-center justify-between rounded-xl bg-[var(--bg)] px-3 py-2.5 text-xs">
           <span className="inline-flex items-center gap-2 font-semibold text-[var(--text)]">
             <Sparkles className="h-4 w-4 text-[#10B981]" />
-            تحليل الصور (Gemini 2.5 Flash)
+            تحليل الصور (Gemini 3.5 Flash Lite)
           </span>
           {geminiConfigured ? (
             <span className="inline-flex items-center gap-1 font-bold text-[#10B981]">

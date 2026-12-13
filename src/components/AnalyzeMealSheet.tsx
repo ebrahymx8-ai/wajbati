@@ -189,7 +189,7 @@ export function AnalyzeMealSheet({
               تحليل الوجبة بالذكاء الاصطناعي
             </h2>
             <p className="text-xs text-[var(--text-muted)]">
-              صوّر وجبتك أو اكتب وصفها وسيفصّل Gemini 2.5 Flash كل مكون بدقة
+              صوّر وجبتك أو اكتب وصفها وسيفصّل Gemini 3.5 Flash Lite كل مكون بدقة
             </p>
           </div>
         </div>
