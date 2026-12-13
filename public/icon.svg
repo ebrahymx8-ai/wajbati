@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="أيقونة وجباتي">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </radialGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="emeraldSoft" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <!-- خلفية داكنة بزوايا مستديرة -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)" />
+
+  <!-- زوايا عدسة الكاميرا (Viewfinder Brackets) -->
+  <g fill="none" stroke="#10B981" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M 108 158 L 108 124 Q 108 108 124 108 L 158 108" />
+    <path d="M 354 108 L 388 108 Q 404 108 404 124 L 404 158" />
+    <path d="M 108 354 L 108 388 Q 108 404 124 404 L 158 404" />
+    <path d="M 354 404 L 388 404 Q 404 404 404 388 L 404 354" />
+  </g>
+
+  <!-- حلقة الطبق / عدسة الكاميرا الخارجية -->
+  <circle cx="256" cy="256" r="128" fill="#0F172A" stroke="url(#emeraldGrad)" stroke-width="16" />
+
+  <!-- حلقة الطبق الداخلية الدقيقة -->
+  <circle cx="256" cy="256" r="96" fill="none" stroke="#10B981" stroke-width="4" stroke-dasharray="14 10" opacity="0.55" />
+
+  <!-- ورقة نباتية عصرية داخل الطبق ترمز للتغذية النظيفة -->
+  <path
+    d="M 204 304 C 202 246 244 196 312 192 C 314 258 274 312 204 304 Z"
+    fill="url(#emeraldSoft)"
+  />
+  <!-- عرق الورقة ولمعة عدسة دقيقة -->
+  <path
+    d="M 208 300 C 236 270 264 242 296 210"
+    fill="none"
+    stroke="#0F172A"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  <!-- نقطة لمعان العدسة -->
+  <circle cx="326" cy="186" r="10" fill="#F8FAFC" opacity="0.9" />
+</svg>

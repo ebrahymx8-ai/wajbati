@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0F172A;
+  --card: #1E293B;
+  --card-elevated: #263349;
+  --border: #334155;
+  --text: #F8FAFC;
+  --text-muted: #94A3B8;
+
+  --cal: #10B981;
+  --protein: #3B82F6;
+  --carbs: #F59E0B;
+  --fat: #F43F5E;
+}
+
+html.light {
+  --bg: #F8FAFC;
+  --card: #FFFFFF;
+  --card-elevated: #F1F5F9;
+  --border: #E2E8F0;
+  --text: #0F172A;
+  --text-muted: #475569;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Cairo', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+  transition: background-color 0.22s ease, color 0.22s ease;
+  overscroll-behavior-y: contain;
+}
+
+.num-tabular {
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+/* Remove number input spinners on mobile/desktop for cleaner decimal editing */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
